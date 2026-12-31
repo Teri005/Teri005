@@ -1,6 +1,6 @@
 <img src="assets/banner.svg" alt="Terry Jheson Aguila, graphic designer and front-end developer" width="100%">
 
-I design logos, jerseys and interfaces, and I build websites and games too. I run [TeriZu Graphix](https://www.behance.net/terryjhaguila05), where I've made brand identities, custom jerseys and posters for schools, teams and local businesses since 2023. BSIT graduate, cum laude. Based in the Philippines and open to work.
+I design logos, jerseys and interfaces, and I build websites and games too. In 2023 I founded [TeriZu Graphix](https://www.behance.net/terryjhaguila05) and started making brand identities, custom jerseys and posters for schools, teams and local businesses. BSIT graduate, cum laude. Based in the Philippines and open to work.
 
 [Portfolio](https://terry-portfolio-bice.vercel.app) &nbsp;·&nbsp; [Behance](https://www.behance.net/terryjhaguila05) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/terryjheson-aguila-46927b334/) &nbsp;·&nbsp; [All links](https://linktr.ee/aguila_tj)
 
@@ -23,7 +23,7 @@ I design logos, jerseys and interfaces, and I build websites and games too. I ru
 | [Uragon Bionic Arm](https://me-l.co/ifgws0ub) | Website design and prototype for Sorsogon Community Innovation Labs | Figma |
 | [Tyrone Works](https://tyrone-works.vercel.app) | Website for a local repair and fabrication shop | React, Vite, Claude |
 | DAYMARK | Planner app for tasks, goals and notes | React, TypeScript, Supabase, Claude |
-| [My portfolio](https://terry-portfolio-bice.vercel.app) | Portfolio site with its own project manager | React, Vite, Vercel |
+| [My portfolio](https://terry-portfolio-bice.vercel.app) | Portfolio site I can update from the browser | React, Vite, Vercel |
 
 ## Tools
 
@@ -31,7 +31,7 @@ I design logos, jerseys and interfaces, and I build websites and games too. I ru
 
 <img src="https://skillicons.dev/icons?i=figma,ps,ai" alt="Figma, Photoshop, Illustrator" height="44">
 
-**Web:** HTML, CSS, JavaScript, React, Framer
+**Web:** HTML, CSS, JavaScript, React, Vite, Vercel, Framer
 
 <img src="https://skillicons.dev/icons?i=html,css,js,react,vite,vercel" alt="HTML, CSS, JavaScript, React, Vite, Vercel" height="44">
 

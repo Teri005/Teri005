@@ -20,8 +20,8 @@ I design logos, jerseys and interfaces, and I build websites and games too. In 2
 | Project | What it is | Made with |
 | :-- | :-- | :-- |
 | [Project Ligtas Sunog](https://ligtassunog.com/) | 3D firefighting simulation game | Unity, C#, Blender |
-| [Uragon Bionic Arm](https://me-l.co/ifgws0ub) | Website design and prototype for Sorsogon Community Innovation Labs | Figma |
-| [Tyrone Works](https://tyrone-works.vercel.app) | Website for a local repair and fabrication shop | React, Vite, Claude |
+| Uragon Bionic Arm | Website design and prototype for Sorsogon Community Innovation Labs | Figma |
+| [Tyrone Works](https://tyrone-works.vercel.app) | Website for a car and motorcycle repair shop | React, Vite, Claude |
 | DAYMARK | Planner app for tasks, goals and notes | React, TypeScript, Supabase, Claude |
 | [My portfolio](https://terry-portfolio-bice.vercel.app) | Portfolio site I can update from the browser | React, Vite, Vercel |
 
